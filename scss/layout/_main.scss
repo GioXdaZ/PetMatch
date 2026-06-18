@@ -1,0 +1,55 @@
+@use '../abstracts/variables' as v;
+@use '../abstracts/mixins' as m;
+
+.container__main {
+    padding: v.$spacing-lg;
+    background-color: v.$bg-color;
+    min-height: calc(100vh - 80px - 100px); // ajusta según altura de header y footer
+}
+
+.main__header {
+    text-align: center;
+    padding: v.$spacing-xl 0;
+
+    .main__titulo {
+        font-family: v.$font-family-base;
+        font-size: 2.5rem;
+        color: v.$color-text-primary;
+        margin-bottom: v.$spacing-md;
+    }
+
+    .main__parrafo {
+        font-family: v.$font-family-base;
+        font-size: 1.6rem;
+        font-weight: bold;
+        color: v.$color-text-secondary;
+        margin-bottom: v.$spacing-md;
+    }
+
+    .main__btn {
+        @include m.shadow-primary(0, 6px, 16px, 0, 0.4);
+        font-family: v.$font-family-base;
+        font-size: 1.1rem;
+        font-weight: bold;
+        padding: v.$spacing-md v.$spacing-lg;
+        background: v.$btn-color-primary;
+        color: v.$color-text-primary;
+        border-radius: 30px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        margin-bottom: v.$spacing-md;
+
+        &:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(v.$color-primary, 0.5);
+            background: v.$btn-color-secondary;
+        }
+    }
+}
+
+.main__cards {
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: v.$spacing-lg;
+    margin-top: v.$spacing-xl;
+}

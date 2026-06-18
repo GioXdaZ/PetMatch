@@ -1,0 +1,28 @@
+@use '../abstracts/variables' as v;
+@use '../abstracts/mixins' as m;
+
+.container__footer {
+    @include m.flex-center;
+    background-color: v.$footer-color;
+    padding: v.$spacing-md v.$spacing-lg;
+    flex-wrap: wrap;
+    gap: v.$spacing-sm;
+    margin-top: auto;
+}
+
+.footer__msg {
+    font-family: v.$font-family-footer;
+    font-size: 1rem;
+    color: v.$color-text-primary;
+
+    .footer__author {
+        font-family: v.$font-family-footer-author;
+        color: v.$color-acent;
+    }
+}
+
+.footer__year {
+    font-family: v.$font-family-footer;
+    font-size: 1rem;
+    color: v.$color-text-primary;
+}

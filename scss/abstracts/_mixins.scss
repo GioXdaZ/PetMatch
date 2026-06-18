@@ -1,0 +1,12 @@
+@use 'variables' as v;
+
+// Mixin para centrar con flexbox (horizontal y vertical)
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin shadow-primary($x: 0, $y: 4px, $blur: 12px, $spread: 0, $opacity: 0.3) {
+    box-shadow: $x $y $blur $spread rgba(v.$color-primary, $opacity);
+}

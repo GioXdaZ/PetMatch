@@ -1,0 +1,31 @@
+@use '../abstracts/variables' as v;
+@use '../abstracts/mixins' as m;
+
+.navbar {
+    @include m.flex-center;
+    justify-content: space-between;
+    padding: v.$spacing-md v.$spacing-lg;
+    background-color: v.$navbar-color;
+
+    &__logo {
+        font-family: v.$font-family-logo;
+        font-size: 1.8rem;
+        color: v.$color-acent;
+    }
+
+    &__links {
+        display: flex;
+        gap: v.$spacing-md;
+
+        .link {
+            font-family: v.$font-family-links;
+            color: v.$color-text-primary;
+            padding: v.$spacing-xs v.$spacing-sm;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: v.$color-acent;
+            }
+        }
+    }
+}
